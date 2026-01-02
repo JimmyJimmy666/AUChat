@@ -1,0 +1,8 @@
+&English
+
+main.title ~ AUChat
+mainwindow.title ~ AUChat - Your programming assistant
+toolbar.title ~ AUChat - Toolbar
+toolbar.databaselabel ~ database: 
+toolbar.cleandatabasebutton ~ clean database
+toolbar.languagelabel ~ language: 

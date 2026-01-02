@@ -1,0 +1,6 @@
+def null() -> None:
+    ...
+
+class Null:
+    def __init__(self) -> None:
+        ...

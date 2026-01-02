@@ -1,0 +1,8 @@
+&简体中文
+
+main.title ~ AU聊天
+mainwindow.title ~ AU聊天 - 你的专属编程助手
+toolbar.title ~ AU聊天 - 工具栏
+toolbar.databaselabel ~ 数据库：
+toolbar.cleandatabasebutton ~ 清除数据库
+toolbar.languagelabel ~ 语言：

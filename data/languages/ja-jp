@@ -1,0 +1,8 @@
+&日本語
+
+main.title ~ AUチャット
+mainwindow.title ~ AUチャット - あなたのプログラミングアシスタント
+toolbar.title ~ AUチャット - ツールバー
+toolbar.databaselabel ~ データベース：
+toolbar.cleandatabasebutton ~ データベースをクリアする
+toolbar.languagelabel ~ 言語：
